@@ -1,5 +1,10 @@
 # 来自 https://raw.githubusercontent.com/GodLike631/Shadow-Rocket/refs/heads/main/hdys_vod_direct.list
 
+# 解析
+DOMAIN-SUFFIX,xn--v4q818bf34b.com
+DOMAIN-SUFFIX,pouyun.com
+DOMAIN-SUFFIX,yparse.ik9.cc
+DOMAIN-SUFFIX,yparse.jn1.cc
 # 酷喵
 DOMAIN-SUFFIX,cokey.xyz
 DOMAIN-SUFFIX,szfx.top
@@ -653,8 +658,6 @@ DOMAIN-SUFFIX,yb1.yoooooo666oo7.com
 DOMAIN-SUFFIX,yese.co
 DOMAIN-SUFFIX,yeshe.tv
 DOMAIN-SUFFIX,yidouge.com
-DOMAIN-SUFFIX,yparse.ik9.cc
-DOMAIN-SUFFIX,yparse.jn1.cc
 DOMAIN-SUFFIX,ysd.yinsd1.sbs
 DOMAIN-SUFFIX,z01.zgtv.online
 DOMAIN-SUFFIX,z1.m1907.top
