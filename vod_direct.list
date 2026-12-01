@@ -66,8 +66,6 @@ DOMAIN-SUFFIX,qkmov.cc
 DOMAIN-SUFFIX,essoog.com
 # 立播
 DOMAIN-KEYWORD,libvio
-# 小黄书
-DOMAIN-SUFFIX,cdn.xchina.download
 # 聚影
 DOMAIN-SUFFIX,mjying.top
 # 木偶
@@ -81,6 +79,8 @@ DOMAIN-SUFFIX,danmu.qianting168.com
 DOMAIN-SUFFIX,dm.ljiaovm.com
 DOMAIN-SUFFIX,justdanmu.irisnb.com
 DOMAIN-SUFFIX,uzdm.616222.xyz
+# 小黄书
+DOMAIN-SUFFIX,cdn.xchina.download
 # 7mmtv.sx
 DOMAIN-KEYWORD,1024cdn
 DOMAIN-SUFFIX,streamsuperpro.com
