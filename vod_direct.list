@@ -26,11 +26,6 @@ DOMAIN-KEYWORD,bfllvip
 DOMAIN-KEYWORD,bfvp
 DOMAIN-KEYWORD,baofeng
 DOMAIN-KEYWORD,picbf
-# 蓝光资源
-DOMAIN-KEYWORD,lgzy
-DOMAIN-SUFFIX,vv00.xyz
-DOMAIN-SUFFIX,lgapi.xyz
-DOMAIN-SUFFIX,lgvideo.xyz
 # 采集站关键词
 DOMAIN-KEYWORD,wsyzy
 DOMAIN-KEYWORD,vvvip-play
@@ -70,11 +65,9 @@ DOMAIN-SUFFIX,muoua.top
 # 枫叶4K、茶杯狐
 DOMAIN-SUFFIX,cd-zj.com
 # 弹幕
+DOMAIN-KEYWORD,danmu
 DOMAIN-SUFFIX,dm.920410.xyz
-DOMAIN-SUFFIX,danmu.iyo.us.ci
-DOMAIN-SUFFIX,danmu.qianting168.com
 DOMAIN-SUFFIX,dm.ljiaovm.com
-DOMAIN-SUFFIX,justdanmu.irisnb.com
 DOMAIN-SUFFIX,uzdm.616222.xyz
 # 小黄书
 DOMAIN-SUFFIX,cdn.xchina.download
@@ -84,6 +77,5 @@ DOMAIN-SUFFIX,streamsuperpro.com
 # missav媒
 DOMAIN-SUFFIX,surrit.com
 DOMAIN-SUFFIX,sixyik.com
-# DOMAIN-SUFFIX,fourhoi.com
 #其它
 DOMAIN-SUFFIX,doubanio.com
