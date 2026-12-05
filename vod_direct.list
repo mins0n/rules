@@ -1,10 +1,5 @@
 # 来自 https://raw.githubusercontent.com/GodLike631/Shadow-Rocket/refs/heads/main/hdys_vod_direct.list
 
-# 瓜子
-DOMAIN-SUFFIX,gz360.tv
-DOMAIN-SUFFIX,wjm.eny7kg.com
-DOMAIN-SUFFIX,haiwaiapi.1fc8ab0.com
-DOMAIN-REGEX,^gz[0-9]+\.app$
 # 解析
 DOMAIN-SUFFIX,maccms.xyz
 DOMAIN-SUFFIX,sspa8.top
