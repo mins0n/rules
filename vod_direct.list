@@ -80,11 +80,11 @@ DOMAIN-KEYWORD,xfyvideo
 # 红果短剧
 DOMAIN-SUFFIX,hongguoduanju.com
 # 盘搜
-DOMAIN-SUFFIX,so.252035.xyz
+DOMAIN,so.252035.xyz
 # 白云网盘
-DOMAIN-SUFFIX,pan.vma.cc
+DOMAIN,pan.vma.cc
 # 万盘
-DOMAIN-SUFFIX,so.yinpai.xyz
+DOMAIN,so.yinpai.xyz
 # 夸克影院
 DOMAIN-SUFFIX,qkmov.cc
 # 立播
@@ -97,16 +97,16 @@ DOMAIN-SUFFIX,muoua.top
 DOMAIN-SUFFIX,cd-zj.com
 # 弹幕
 DOMAIN-KEYWORD,danmu
-DOMAIN-SUFFIX,dm.920410.xyz
-DOMAIN-SUFFIX,dm.ljiaovm.com
-DOMAIN-SUFFIX,uzdm.616222.xyz
+DOMAIN,dm.920410.xyz
+DOMAIN,dm.ljiaovm.com
+DOMAIN,uzdm.616222.xyz
 # 小黄书
-DOMAIN-SUFFIX,cdn.xchina.download
+DOMAIN,cdn.xchina.download
 # 7mmtv.sx
 DOMAIN-KEYWORD,1024cdn
 DOMAIN-SUFFIX,streamsuperpro.com
-# missav媒
+# missav
 DOMAIN-SUFFIX,surrit.com
 DOMAIN-SUFFIX,sixyik.com
-#其它
+#豆瓣图
 DOMAIN-SUFFIX,doubanio.com
