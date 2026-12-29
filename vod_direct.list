@@ -1,5 +1,32 @@
 # 来自 https://raw.githubusercontent.com/GodLike631/Shadow-Rocket/refs/heads/main/hdys_vod_direct.list
 
+# 玩偶
+DOMAIN,woggpan.888484.xyz
+DOMAIN,www.wogg.live
+DOMAIN,woggpan.333232.xyz
+DOMAIN,www.wogg.net
+# 木偶
+DOMAIN-SUFFIX,666291.xyz
+DOMAIN,333.333291.xyz
+DOMAIN,www.muoua.top
+# 多多
+DOMAIN,pan.yydsys.de
+DOMAIN,tv.214521.xyz
+DOMAIN,yydsys.de5.net
+DOMAIN,tv.yydsys.cc
+# 欧歌
+DOMAIN-SUFFIX,nxog.eu.org
+DOMAIN,woog.430520.xyz
+# 花卷
+DOMAIN,www.hjzhencai.top
+DOMAIN,www.huanjuanwp.shop
+DOMAIN,www.panhuajuan.cc
+DOMAIN,www.aihuajuan.top
+# 虎斑、小斑
+IP-CIDR,103.40.14.172/32,no-resolve
+IP-CIDR,38.76.197.172/32,no-resolve
+# 二小
+DOMAIN,www.2xiaopan.one
 # 直播
 DOMAIN-SUFFIX,cmsrict.com
 # 4kvm.net
